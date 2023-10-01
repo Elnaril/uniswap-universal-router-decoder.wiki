@@ -2,3 +2,5 @@
 
 - Announcements: [Twitter](https://twitter.com/ElnarilDev), [Discussions](https://github.com/Elnaril/uniswap-universal-router-decoder/discussions/categories/announcements)
 - [Tutorial](https://hackernoon.com/how-to-buy-a-token-on-the-uniswap-universal-router-with-python)
+- Recipes
+  - [How to decode a transaction sent to the Universal Router ?](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/Decode_Transaction)
