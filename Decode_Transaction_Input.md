@@ -8,7 +8,7 @@ input_data = "0x3593564c00000000000000000000000000000000000000000000000000000000
 
 ## Codec creation
 
-In this case we don't need to instantiate the codec with a rpc endpoint or a `Web3` instance. We can create as simply as:
+In this case we don't need to instantiate the codec with a rpc endpoint or a `Web3` instance. We can create it as simply as:
 
 ```python
 from uniswap_universal_router_decoder import RouterCodec
