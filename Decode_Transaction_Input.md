@@ -57,3 +57,10 @@ Here is the value of `decoded_input_data`:
 )
 
 ```
+
+To get the function names:
+```python
+decoded_input_data[0].fn_name  # "execute"
+decoded_input_data[1]['inputs'][0][0].fn_name  # "WRAP_ETH"
+decoded_input_data[1]['inputs'][1][0].fn_name  # "V2_SWAP_EXACT_IN"
+```
