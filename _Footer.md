@@ -2,3 +2,5 @@ If you find this library useful, consider a donation :)
 
  - https://www.buymeacoffee.com/elnaril
  - Ethereum compatible: 0xe32A121C89121bF8B829D6d88BBEA89e5d88f002
+
+Thank you to all [supporters](https://github.com/Elnaril/uniswap-universal-router-decoder/discussions/11)!! 🙏
