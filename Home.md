@@ -10,4 +10,5 @@
 	+ [How to decode a transaction input data ?](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/Decode_Transaction_Input)
 	+ [How to decode a Uniswap V3 path ?](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/Decode_Uniswap_V3_Path)
 	+ [How to encode a Uniswap V3 path ?](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/Encode_Uniswap_V3_Path)
+	+ [How to encode a Uniswap V4 pool id ?](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/Encode_Uniswap_V4_Pool_Id)
 
