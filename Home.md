@@ -1,7 +1,7 @@
 # Welcome to the uniswap-universal-router-decoder wiki!
 
 - Announcements: [Twitter](https://twitter.com/ElnarilDev), [Discussions](https://github.com/Elnaril/uniswap-universal-router-decoder/discussions/categories/announcements)
-- [Release Notes](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/Release_Notes.md)
+- [Release Notes](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/Release_Notes)
 - Tutorials:
 	+ [How to buy a token on the Uniswap Universal Router](https://hackernoon.com/how-to-buy-a-token-on-the-uniswap-universal-router-with-python)
 	+ [How to Use Permit2 with the Uniswap Universal Router](https://hackernoon.com/python-how-to-use-permit2-with-the-uniswap-universal-router)
