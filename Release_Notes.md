@@ -1,5 +1,15 @@
 # Release Notes
 
+## v2.1.0
+- Add support for PERMIT2_PERMIT_BATCH
+- Add support for PERMIT2_TRANSFER_FROM_BATCH
+- Refactor all integration tests to use Anvil i/o Ganache
+- Replace typing features deprecated since Python 3.9
+- Get test coverage back to 100%
+- Refactor ABI builder
+- Add support for Python 3.14
+
+
 ## v2.0.0
 
 - Add support for V4 functions and features:
