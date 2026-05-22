@@ -1,5 +1,21 @@
 # Release Notes
 
+## v3.0.0 - breaking changes
+- Update UR address and abi to match v2.1.1
+- Add support for UR v2.1.1 swaps
+- Add async support
+- Remove support for Python 3.9
+- Remove support for Web3 < 7.14
+- Full pyproject.toml support (remove requirements.txt files)
+- Replace Mypy with Basedpyright
+- Refactor abi builder - part 2
+- Improve typing
+- Add pep-561 marker file (py.typed)
+- Add tick, sqrtPriceX96, and liquidity related functions
+- Possibility to call directly the encoder i/o using chain()
+- Make `decode.transaction()` and `decode.function_input()` outputs consistent
+
+
 ## v2.1.0
 - Add support for PERMIT2_PERMIT_BATCH
 - Add support for PERMIT2_TRANSFER_FROM_BATCH
@@ -10,7 +26,7 @@
 - Add support for Python 3.14
 
 
-## v2.0.0
+## v2.0.0 - breaking changes
 
 - Add support for V4 functions and features:
     - V4_INITIALIZE_POOL
@@ -88,13 +104,13 @@
 - Change v*_swap_exact_in_from_balance payer_is_sender default to False. This parameter will be removed in the next version.
 
 
-## v0.9.0
+## v0.9.0 - breaking changes
 
 - Add support for UNWRAP_WETH encoding (close ticket #7)
 - Add v2_swap_exact_in_from_balance() and v3_swap_exact_in_from_balance(): 2 convenient methods which are used when the exact in_amount is not known when the transaction is built, typically chained after a V*_SWAP_EXACT_IN.
 
 
-## v0.8.0
+## v0.8.0 - breaking changes
 
 - Breaking changes because of refactoring
 - Command chaining extension: all supported UR functions can now be chained in a single transaction
