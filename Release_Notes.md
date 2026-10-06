@@ -1,5 +1,10 @@
 # Release Notes
 
+## v3.1.0
+- Update UR address and abi to match v2.1.2
+- Add support for web3 v8
+
+
 ## v3.0.0 - breaking changes
 - Update UR address and abi to match v2.1.1
 - Add support for UR v2.1.1 swaps
