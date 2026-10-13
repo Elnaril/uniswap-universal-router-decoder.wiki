@@ -1,5 +1,6 @@
 # Welcome to the uniswap-universal-router-decoder wiki!
 
+- [Why use the Python Uniswap Universal Router SDK ?](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/Why_Use_The_SDK)
 - [How to get started with the Python Uniswap Universal Router SDK ?](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/Getting_Started)
 - Announcements: [Twitter](https://twitter.com/ElnarilDev), [Discussions](https://github.com/Elnaril/uniswap-universal-router-decoder/discussions/categories/announcements)
 - [Release Notes](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/Release_Notes)
