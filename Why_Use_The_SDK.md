@@ -8,7 +8,8 @@ The object of this SDK is to make the UR easy to use with Python, in both direct
 
 ## An SDK dedicated to the Universal Router ...
 
-All SDK features are about UR functions or utilities that help with them.
+All SDK features are about UR functions or utilities that help with them.  
+It will work on all blockchains where the UR is deployed.
 
 ## ... and to its users
 
@@ -18,6 +19,7 @@ The SDK makes the job easier for developers:
 - Chaining of the encoding methods
 - Support for async applications
 - Active development to keep track with the UR, Python and web3.py releases
+- Plenty of docs, recipes, tutorials and integration tests
 
 ## Decode
 
