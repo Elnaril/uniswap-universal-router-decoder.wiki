@@ -21,4 +21,5 @@
 	+ [How to encode a Permit2 permit ?](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/Encode_Permit2_Permit)
 	+ [How to chain several commands in the same transaction ?](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/Chain_Multiple_Commands)
 	+ [How to build a full transaction to the Universal Router ?](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/Build_Transaction)
+	+ [How to install and configure the SDK MCP server in Zed ?](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/MCP_Server_Zed)
 
