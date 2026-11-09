@@ -13,6 +13,7 @@
 		* MCP installations
 			- [How to install and configure the SDK MCP server in Zed ?](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/MCP_Server_Zed)
 			- [How to install and configure the SDK MCP server in VS Code ?](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/MCP_Server_VSCode)
+			- [How to install and configure the SDK MCP server in Claude Code and Claude Desktop ?](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/MCP_Server_Claude_Code_Desktop)
 	+ Decoding
 		* [How to decode a transaction sent to the Universal Router ?](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/Decode_Transaction)
 		* [How to decode a transaction input data ?](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/Decode_Transaction_Input)
