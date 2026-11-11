@@ -26,5 +26,6 @@
 		* [How to encode a multi-hop swap ?](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/Encode_Multi_Hop_Swap)
 		* [How to encode an ETH wrap or unwrap ?](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/Encode_Wrap_Unwrap_Eth)
 		* [How to encode a Permit2 permit ?](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/Encode_Permit2_Permit)
+		* [How to encode a V3 position manager call ?](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/Encode_V3_Position_Manager_Call)
 		* [How to chain several commands in the same transaction ?](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/Chain_Multiple_Commands)
 		* [How to build a full transaction to the Universal Router ?](https://github.com/Elnaril/uniswap-universal-router-decoder/wiki/Build_Transaction)
